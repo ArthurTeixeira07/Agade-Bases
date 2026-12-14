@@ -1,11 +1,46 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
     <title>Agadê Bases</title>
 </head>
 <body>
-    <h1>Agadê Bases</h1>
+    <header class="formulario_titulo">
+        <h1>
+            Agadê Bases
+        </h1>
+    </header>
+    
+    <form action="">
+        <!-- metadados para base de dados -->
+        <section class="metadados">
+            <label for="nome">nome:</label>
+            <input type="text" id="nome" class="input" required>
+
+            <label for="descricao">descricao:</label>
+            <textarea id="descricao" rows="5" cols="20" class="input" required></textarea>
+
+            <label for="tabela_destino">tabela_destino:</label>
+            <input type="text" id="tabela_destino" class="input" required>
+
+            <label for="fonte">fonte:</label>
+            <input type="text" id="fonte" class="input" required>
+
+            <label for="delimitador">delimitador:</label>
+            <input type="text" id="delimitador" class="input" required>
+        </section>
+        <!-- busca de package's e resouce's-->
+        <section class="busca">
+            <label for="fonte_api">fonte_api:</label>
+            <input 
+                type="text" 
+                id="fonte_api"
+                name="fonte_api"
+                class="input"
+                >
+        </section>
+    </form>
 </body>
 </html>
