@@ -1,0 +1,62 @@
+/* eset de layout padrão da página*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*posicionamento de titulo e cabeçalho*/
+.titulo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+    border-bottom: 4px solid #ccc;
+    margin-bottom: 24px;
+}
+
+/*estilo do titulo*/
+.titulo h1 {
+    font-size: 2.2rem;
+    color: #000;
+}
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 32px;
+}
+
+/*posicionamento de layout*/
+.form {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    margin-top: 8px;
+}
+
+/*posicionamento de cada section (lado a lado)*/
+.container{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 6px;
+}
+
+/*estilo dos inputs*/
+.container input, textarea {
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+}
+
+.container input:focus, textarea:focus {
+    outline: none;
+}
+
+.container textarea {
+    resize: vertical;
+}
+
+/*tamanho dos campos*/
+.input-pequeno {width: 80px;}
