@@ -48,6 +48,7 @@ main {
 .container input, textarea {
     padding: 10px 12px;
     border: 1px solid #ccc;
+    font-family: inherit;
 }
 
 .container input:focus, textarea:focus {
@@ -60,3 +61,16 @@ main {
 
 /*tamanho dos campos*/
 .input-pequeno {width: 80px;}
+
+/*posicionamento dos botões*/
+.botoes {
+    gap: 18px;
+    margin-top: 8px;
+}
+
+button {
+    padding: 5px 6px;
+    max-width: 132px;
+    border: 1px solid #ccc;
+    border-radius: 0;
+}
